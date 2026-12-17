@@ -32,7 +32,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin",
-            "commit": "__CODE_COMMIT_SHA__"
+            "commit": "f8eeb63d28241ac3f0ce6a38fd5be42d5ce1525e"
           },
           "engines": {
             "dsh": "^0.3.0-rc.3"
