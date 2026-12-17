@@ -1,0 +1,3 @@
+- insert:
+    - id: account-balance
+      name: 'mumu-deepseek-balance-inquiry-plugin'

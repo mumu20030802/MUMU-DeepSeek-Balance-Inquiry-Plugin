@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tgz
+!downloads/*.tgz
+.plugin-market/
+.DS_Store
+Thumbs.db

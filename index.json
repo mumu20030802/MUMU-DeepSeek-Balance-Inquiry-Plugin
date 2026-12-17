@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "MUMU DSH Plugins",
+    "zh": "MUMU DSH 插件"
+  },
+  "description": {
+    "en": "Community plugins for DeepSeek Harness by MUMU.",
+    "zh": "MUMU 制作的 DeepSeek Harness 社区插件。"
+  },
+  "plugins": [
+    {
+      "name": "mumu-deepseek-balance-inquiry-plugin",
+      "title": {
+        "en": "MUMU DeepSeek Balance Inquiry Plugin",
+        "zh": "MUMU DeepSeek 余额查询插件"
+      },
+      "description": {
+        "en": "Shows your DeepSeek account balance below the DeepSeek Harness composer using Harness's own account balance source. Refreshes every 30 seconds; click to refresh.",
+        "zh": "在 DeepSeek Harness 对话输入框下方显示 DeepSeek 账号余额，数据复用 Harness 内部账号余额接口。每 30 秒自动刷新，点击可立即刷新。"
+      },
+      "icon": "icon.png",
+      "author": "MUMU",
+      "homepage": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin#readme",
+      "repository": {
+        "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin"
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1797509252,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin",
+            "commit": "__CODE_COMMIT_SHA__"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MUMU DeepSeek Balance",
+    "description": "Shows your DeepSeek account top-up balance in the composer status strip, using the same account balance source as Settings → Account balance. It refreshes every 30 seconds, when you return to the Harness window, and when you click the balance. While signed out or if the balance cannot be read, it shows --. Turning the plugin off removes the badge and changes no account data or settings."
+  }
+}

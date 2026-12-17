@@ -1,0 +1,55 @@
+{
+  "name": "mumu-deepseek-balance-inquiry-plugin",
+  "version": "1.0.1",
+  "description": "DeepSeek Harness plugin that shows your DeepSeek account balance beneath the message composer.",
+  "license": "MIT",
+  "author": "MUMU",
+  "homepage": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "account-balance",
+    "余额"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}
