@@ -17,7 +17,8 @@
 
 ## 环境要求
 
-- DeepSeek Harness `0.3.0-rc.3`，兼容范围 `^0.3.0-rc.3`。
+- DeepSeek Harness `0.4.0-rc.1`，兼容范围 `^0.4.0-rc.1`。
+- 仍在使用 DSH 0.3.x 的用户请安装索引中的 1.0.1 版本；1.0.2 起改用 0.4 的 Cordis 关联服务键。
 - 已在 Harness 中登录 DeepSeek 账号；未登录时余额条显示 `--`。
 
 ## 安装
@@ -56,16 +57,16 @@ https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin
 如果 Add plugin 提示「连接 GitHub 超时」，请不要继续重试 GitHub 地址，改填下面这个 GitHub Pages 提供的 `.tgz` 直链：
 
 ```text
-https://mumu20030802.github.io/MUMU-DeepSeek-Balance-Inquiry-Plugin/downloads/mumu-deepseek-balance-inquiry-plugin-1.0.1.tgz
+https://mumu20030802.github.io/MUMU-DeepSeek-Balance-Inquiry-Plugin/downloads/mumu-deepseek-balance-inquiry-plugin-1.0.2.tgz
 ```
 
-这个地址由本仓库的 GitHub Pages 站点提供，不需要访问 github.com；已在 DSH `0.3.0-rc.3` 实际安装验证。如果你已经把本仓库下载到本机，也可以在 Add plugin 里填本地目录路径（包含 `package.json` 的那层目录）。
+这个地址由本仓库的 GitHub Pages 站点提供，不需要访问 github.com；已在 DSH `0.4.0-rc.1` 实际安装验证。如果你已经把本仓库下载到本机，也可以在 Add plugin 里填本地目录路径（包含 `package.json` 的那层目录）。
 
 > 说明：Discover 索引里的安装来源目前是 GitHub Git 仓库；当网络无法访问 github.com 时，Discover 的安装也会超时。此时请使用本节的压缩包直链或本地目录安装。
 
 ### 方式四：下载 Release 压缩包
 
-在 [Releases](https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin/releases) 下载 `mumu-deepseek-balance-inquiry-plugin-1.0.1.tgz`，使用 Add plugin 的本地包 / tarball 安装方式，或在 profiles 的 `package.json` 中以本地路径安装。仓库源码也可以直接通过 DSH 的 Git 方式安装。
+在 [Releases](https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin/releases) 下载 `mumu-deepseek-balance-inquiry-plugin-1.0.2.tgz`，使用 Add plugin 的本地包 / tarball 安装方式，或在 profiles 的 `package.json` 中以本地路径安装。仓库源码也可以直接通过 DSH 的 Git 方式安装。
 
 ### 更新与卸载
 
@@ -107,7 +108,7 @@ node tests/market-index.test.cjs
 - 错误处理后不显示旧金额、账号状态恢复、资源释放。
 - 插件市场索引的包名、版本、来源 commit 与图标路径。
 
-运行环境：DSH `0.3.0-rc.3`。如果你使用其他 DSH 版本，请在 `package.json` 的 `engines.dsh` 中确认兼容范围后再安装。
+运行环境：DSH `0.4.0-rc.1`。如果你使用其他 DSH 版本，请在 `package.json` 的 `engines.dsh` 中确认兼容范围后再安装。
 
 ## 许可证
 

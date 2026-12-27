@@ -103,7 +103,7 @@ assert.equal(manifest.type, 'module');
 assert.equal(manifest.exports['./client'], './client.js');
 assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml');
 assert.equal(manifest.dsh.client.platform, 'web');
-assert.ok(manifest.engines.dsh.includes('0.3.0'));
+assert.equal(manifest.engines.dsh, '^0.4.0-rc.1');
 for (const locale of ['en', 'zh']) {
   const data = JSON.parse(fs.readFileSync(path.join(root, 'locale', `${locale}.json`), 'utf8'));
   assert.ok(data.meta.title.length > 0);

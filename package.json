@@ -1,6 +1,6 @@
 {
   "name": "mumu-deepseek-balance-inquiry-plugin",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "DeepSeek Harness plugin that shows your DeepSeek account balance beneath the message composer.",
   "license": "MIT",
   "author": "MUMU",
@@ -37,7 +37,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.3"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

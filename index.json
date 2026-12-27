@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "1.0.2",
+          "publishTimestamp": 1798389119,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin",
+            "commit": "__CODE_COMMIT_SHA__"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
           "version": "1.0.1",
           "publishTimestamp": 1797509252,
           "source": {

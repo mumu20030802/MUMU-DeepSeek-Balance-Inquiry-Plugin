@@ -572,7 +572,7 @@ window.__ModuleLoader__.load({
       );
     }
 
-    const inject = ['slots', 'locale', 'remote', 'remote.account', 'remoteAccess', 'accountUi'];
+    const inject = ['slots', 'locale', 'remote', 'remote:account', 'remoteAccess', 'accountUi'];
 
     function apply(ctx) {
       ctx.effect(
